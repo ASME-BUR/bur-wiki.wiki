@@ -1,5 +1,5 @@
 * [Home](./Home)
 * **Software**
-  * [Installing Gazebo](./Installing-Gazebo)
-    * test
-  * [Running Gazebo](./Running-Gazebo)
+  * **Gazebo**
+    * [Installing Gazebo](./Installing-Gazebo)
+    * [Running Gazebo](./Running-Gazebo)
