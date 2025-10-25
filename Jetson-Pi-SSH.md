@@ -1,0 +1,13 @@
+**Command**: `[USERNAME]@[IP ADDRESS]`
+
+* If you are SSH-ing over Wifi, make sure you're connected to the same network as the target device!
+
+#### Device Logins ####
+
+Raspberry Pi: username `[FILL IN]`, password `[FILL IN]` 
+
+* IP address (Ethernet): `10.42.0.24`
+
+* IP address (IEEE lab wifi): `192.168.1.50`
+
+Jetson Orin: [update]
