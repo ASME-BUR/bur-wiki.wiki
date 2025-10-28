@@ -6,6 +6,7 @@
       <ol>
         <li><a href="./Installing-Linux">Installing Linux</a>
         <li><a href="./Setup-&-Installation">Installing ROS2 + BUR Software Setup</a>
+        <li><a href="./Using-ROS2">Using ROS2</a>
         <li><details>
           <summary><b>Gazebo</b></summary>
           <ol>
