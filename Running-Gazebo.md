@@ -8,6 +8,7 @@
 2. Regenerate the URDF -- from the `bur-gazebo/bur_gz` folder, run `gen_urdf.sh`
 3. Run Gazebo -- from the `bur-gazebo/bur_gz` folder, run: `ign gazebo worlds/demo_world.sdf`
 4. **In a new terminal** -- spawn the robot: `ign service -s /world/ocean/create --reqtype ignition.msgs.EntityFactory --reptype ignition.msgs.Boolean --timeout 1000 --req 'sdf_filename: "[PATH_TO_REPO]/bur-gazebo/bur_gz/urdf/bur.urdf", name: "urdf_model"'`
+    * Replace `[PATH_TO_REPO]` with whatever your absolute path to the `bur-gazebo` directory (under `src/submodules/ASME-BUR/bur-gazebo` if you're in`bur-onboard`) is! You can use `pwd` to get the absolute path to your current directory
 
 You should now be able to see a model of the robot in the Gazebo window:
  
