@@ -1,7 +1,25 @@
-1. [Home](./Home)
-2. **Software**
-    1. [Repository Setup](./Setup-&-Installation)
-    2. [Jetson/Pi SSH](./Jetson-Pi-SSH)
-    3. **Gazebo**
-        1. [Installing Gazebo](./Installing-Gazebo)
-        2. [Running Gazebo](./Running-Gazebo)
+<ol>
+  <li><a href="./Home">Home</a>
+  <li><b>Software</b><ol>
+    <li><details>
+      <summary><b>Getting Started</b></summary>
+      <ol>
+        <li><a href="./Installing-Linux">Installing Linux</a>
+        <li><a href="./Setup-&-Installation">Installing ROS2 + BUR Software Setup</a>
+        <li><details>
+          <summary><b>Gazebo</b></summary>
+          <ol>
+            <li><a href="./Installing-Gazebo">Installing Gazebo</a>
+            <li><a href="./Running-Gazebo">Running Gazebo</a>
+          </ol>
+        </details>
+      </ol>
+    </details>
+    <li><details>
+      <summary><b>Misc. Guides</b></summary>
+      <ol>
+         <li><a href="./Jetson-Pi-SSH">Jetson/Pi SSH</a>
+      </ol>
+    </details>
+  </ol>
+</ol>
