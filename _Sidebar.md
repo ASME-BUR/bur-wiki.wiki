@@ -20,6 +20,7 @@
       <summary><b>Misc. Guides</b></summary>
       <ol>
          <li><a href="./Jetson-Pi-SSH">Jetson/Pi SSH</a>
+         <li><a href="./Controller-Config-&-Output">Controller Output</a>
       </ol>
     </details>
   </ol>
