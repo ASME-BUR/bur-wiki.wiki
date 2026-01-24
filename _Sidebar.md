@@ -17,9 +17,15 @@
       </ol>
     </details>
     <li><details>
-      <summary><b>Misc. Guides</b></summary>
+      <summary><b>Robot Software</b></summary>
       <ol>
          <li><a href="./Jetson-Pi-SSH">Jetson/Pi SSH</a>
+         <li><a href="./Using-Jetson-Pi-For-Localization">Jetson+Pi Localization</a>
+      </ol>
+    </details
+    <li><details>
+      <summary><b>Misc. Guides</b></summary>
+      <ol>
          <li><a href="./Controller-Config-&-Output">Controller Output</a>
       </ol>
     </details>
