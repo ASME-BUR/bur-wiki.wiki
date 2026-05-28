@@ -1,5 +1,6 @@
 <ol>
   <li><a href="./Home">Home</a>
+  <li><a href="./Trainings">BUR Trainings</a>
   <li><b>Software</b><ol>
     <li><details>
       <summary><b>Getting Started</b></summary>
