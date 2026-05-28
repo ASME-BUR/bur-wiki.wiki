@@ -13,6 +13,7 @@
     <li><details>
       <summary><b>Robot Software</b></summary>
       <ol>
+         <li><a href="./Our-Software-Stack">Our Software Stack</a>
          <li><a href="./Jetson-Pi-SSH">Jetson/Pi SSH</a>
          <li><a href="./Using-Jetson-Pi-For-Localization">Jetson+Pi Localization</a>
       </ol>
